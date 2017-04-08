@@ -1,4 +1,4 @@
-### Providing data: Overview and expectations
+### Overview 
 
 Data should be provided in CSV format (i.e., comma delimited), locally or via URL. 
 
@@ -6,6 +6,17 @@ The user should also provide the name of the variables that correspond to the (b
 
 - After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
 
+
+
+### Structural Expectations
+
+1. The application will attempt to generate plots for all variables provided within the dataset, so any extraneous variables should be omitted from the dataset ahead of time. 
+2. Any string-valued covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be omitted from plotting.
+ - This covariate will also be omitted from any plots that require its sample mean.
+3. Any numeric covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be treated as continuous. This has implications for 
+ - plotting: bar chart versus histogram, respectively
+ - calculating sample means: for categorical covariates, the mean will be the average of the numeric codings
+ 
 
 ### Implementation Notes
 

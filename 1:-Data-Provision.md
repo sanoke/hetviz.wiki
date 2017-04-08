@@ -1,5 +1,10 @@
-### Structure
+### Providing data: Overview and expectations
 
+Data should be provided in CSV format (i.e., comma delimited), locally or via URL. 
+
+The user should also provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
+
+- After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
 
 
 ### Implementation Notes
@@ -15,7 +20,7 @@ There exist many data formats and unfortunately, the syntactic process for impor
 #### Importing and wrangling data in R: `data.table` or `readr`/`dplyr`?
 
 The decision on the data import backend was between two popular packages, `data.table` ([CRAN](https://CRAN.R-project.org/package=data.table), [GitHub](https://github.com/Rdatatable/data.table/wiki)) and `readr` ([CRAN](https://CRAN.R-project.org/package=readr), [GitHub](https://github.com/tidyverse/readr)) to import data + `dplyr` ([CRAN](https://CRAN.R-project.org/package=dplyr), [GitHub](https://github.com/tidyverse/dplyr)) to wrangle them. 
-There is ongoing discussion (e.g., on [SO](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library)) on the pros and cons of each, including contributions from the co/developers of each package. To briefly summarize, `data.table` is faster (particularly for very large [e.g., 100GB in RAM] datasets), but `readr`/`dplyr` syntax is more readable, and the packages are better integrated within the ecosystem of R packages. According to [`readr` documentation](https://cran.r-project.org/web/packages/readr/README.html_,
+There is ongoing discussion (e.g., on [SO](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library)) on the pros and cons of each, including contributions from the co/developers of each package. To briefly summarize, `data.table` is faster (particularly for very large [e.g., 100GB in RAM] datasets), but `readr`/`dplyr` syntax is more readable, and the packages are better integrated within the ecosystem of R packages. According to [`readr` documentation](https://cran.r-project.org/web/packages/readr/README.html),
 
 > `data.table` has a function similar to `read_csv()` called `fread()`. Compared to `fread()`, `readr` functions:
 >

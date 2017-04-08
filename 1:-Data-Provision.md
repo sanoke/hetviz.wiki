@@ -1,4 +1,4 @@
-### Overview 
+## Overview 
 
 Data should be provided as a flat file in CSV format (i.e., comma delimited), locally or via URL. 
 
@@ -8,7 +8,7 @@ The user should also provide the name of the variables that correspond to the (b
 
 
 
-### Structural Expectations
+## Structural Expectations
 
 - The application will attempt to generate plots for all variables provided within the dataset, so any extraneous variables should be omitted from the dataset ahead of time. 
 - All covariates should be numeric. Factor variables are acceptable, but user is responsible for the proper coding of the underlying numeric value.
@@ -18,9 +18,9 @@ The user should also provide the name of the variables that correspond to the (b
   - calculating sample means: for categorical covariates, the mean will be the average of the numeric codings
  
 
-### Implementation Notes
+## Implementation Notes
 
-#### Supported data types
+### Supported data types
 
 There exist many data formats and unfortunately, the syntactic process for importing these data into R is highly dependent on the exact formatting ([tutorial 1](https://www.datacamp.com/community/tutorials/r-data-import-tutorial), [tutorial 2](https://www.datacamp.com/community/tutorials/importing-data-r-part-two)). CSV was chosen as the primary data format for the following reasons:
 
@@ -28,7 +28,7 @@ There exist many data formats and unfortunately, the syntactic process for impor
 - the comma delimiter is relatively standard across operating systems (as compared to the tab) 
 - there exist several functions for importing this format efficiently 
 
-#### Importing and wrangling data in R: `data.table` or `readr`/`dplyr`?
+### Importing and wrangling data in R: `data.table` or `readr`/`dplyr`?
 
 The decision on the data import backend was between two popular packages, `data.table` ([CRAN](https://CRAN.R-project.org/package=data.table), [GitHub](https://github.com/Rdatatable/data.table/wiki)) and `readr` ([CRAN](https://CRAN.R-project.org/package=readr), [GitHub](https://github.com/tidyverse/readr)) to import data + `dplyr` ([CRAN](https://CRAN.R-project.org/package=dplyr), [GitHub](https://github.com/tidyverse/dplyr)) to wrangle them. 
 There is ongoing discussion (e.g., on [SO](http://stackoverflow.com/questions/21435339/data-table-vs-dplyr-can-one-do-something-well-the-other-cant-or-does-poorly) and [Quora](https://www.quora.com/Which-is-better-to-use-for-data-manipulation-dplyr-package-or-data-table-library)) on the pros and cons of each, including contributions from the co/developers of each package. To briefly summarize, `data.table` is faster (particularly for very large [e.g., 100GB in RAM] datasets), but `readr`/`dplyr` syntax is more readable, and the packages are better integrated within the ecosystem of R packages. According to [`readr` documentation](https://cran.r-project.org/web/packages/readr/README.html),

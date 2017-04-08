@@ -11,8 +11,8 @@ The user should also provide the name of the variables that correspond to the (b
 ### Structural Expectations
 
 - The application will attempt to generate plots for all variables provided within the dataset, so any extraneous variables should be omitted from the dataset ahead of time. 
-- Any string-valued covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be omitted from plotting.
-  - This covariate will also be omitted from any plots that require its sample mean.
+- All covariates should be numeric. Factor variables are acceptable, but user is responsible for the proper coding of the underlying numeric value.
+- **[FUTURE FEATURE]** ~~Any string-valued covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be omitted from plotting.~~
 - Any numeric covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be treated as continuous. This has implications for 
   - plotting: bar chart versus histogram, respectively
   - calculating sample means: for categorical covariates, the mean will be the average of the numeric codings

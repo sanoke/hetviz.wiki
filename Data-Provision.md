@@ -5,7 +5,7 @@ Data should be provided as a flat file in CSV format (i.e., comma delimited), lo
 The user should provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
 
 - After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
-
+- If the user does not provide estimates of each observation's individual treatment effect (ITE), the subgroup-specific treatment effect is estimated as the difference between the average outcomes in the two treatment groups. 
 
 
 ## Structural Expectations

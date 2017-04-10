@@ -2,7 +2,7 @@
 
 Data should be provided as a flat file in CSV format (i.e., comma delimited), locally or via URL. 
 
-The user should also provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
+The user should provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
 
 - After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
 
@@ -10,10 +10,11 @@ The user should also provide the name of the variables that correspond to the (b
 
 ## Structural Expectations
 
+- The first line of the data file should be unquoted names of the variables. There should be no row names.
 - The application will attempt to generate plots for all variables provided within the dataset, so any extraneous variables should be omitted from the dataset ahead of time. 
-- All covariates should be numeric. Factor variables are acceptable, but user is responsible for the proper coding of the underlying numeric value. 
-- String-valued covariates are ignored.
-- **[FUTURE FEATURE]** ~~Any string-valued covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be omitted from plotting.~~
+- All covariates should be numeric. String-valued covariates are ignored.
+  - The [decimal mark](https://en.wikipedia.org/wiki/Decimal_mark) is used to "separate the integer part from the fractional part of a number written in decimal form".
+- **[FUTURE FEATURE]** ~~Any string-valued covariates will be treated as factors if there are less than 15 levels (inclusive). Otherwise, the covariate will be omitted from plotting.~~
 - Any numeric covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be treated as continuous. This has implications for 
   - plotting: bar chart versus histogram, respectively
   - calculating sample means: for categorical covariates, the mean will be the average of the numeric codings

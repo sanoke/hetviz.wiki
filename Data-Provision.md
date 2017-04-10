@@ -6,6 +6,7 @@ The user should provide the name of the variables that correspond to the (binary
 
 - After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
 - If the user does not provide estimates of each observation's individual treatment effect (ITE), the subgroup-specific treatment effect is estimated as the *difference* between the average outcomes in the two treatment groups. 
+- Missing values should be provided as a blank (i.e., will appear as two consecutive commas in the data file).
 
 
 ## Structural Expectations

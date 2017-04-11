@@ -1,6 +1,6 @@
 ## Overview 
 
-Data should be provided as a flat file in CSV format (i.e., comma delimited), locally or via URL. 
+Data should be provided as a flat file in CSV format (i.e., comma delimited), stored locally. 
 
 The user should provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
 

@@ -2,9 +2,14 @@
 
 Data should be provided as a flat file in CSV format (i.e., comma delimited), stored locally. 
 
-The user should provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
+At minimum, the data should contain
+1. an **outcome** variable (can be binary or continuous)
+2. a **treatment** variable (binary, coded as 0 for 'control' and 1 as 'treated')
+3. a variable containing each observation's **subgroup assignment** (integer-valued)
 
-- After providing the data, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
+The user will be given an opportunity to provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
+
+- After providing the datafile, the user will be given an opportunity to preview them. The user can use this preview to identify + provide the names of the treatment, outcome, and subgroup variables.
 - If the user does not provide estimates of each observation's individual treatment effect (ITE), the subgroup-specific treatment effect is estimated as the *difference* between the average outcomes in the two treatment groups. 
 - Missing values should be provided as a blank (i.e., will appear as two consecutive commas in the data file).
 

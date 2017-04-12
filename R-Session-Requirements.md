@@ -11,3 +11,4 @@ The following packages must be installed on your machine for **hetviz** to run:
 - **shinyjs**
 - **DT**
 
+TO DO: put the version numbers of the packages used to build this application.

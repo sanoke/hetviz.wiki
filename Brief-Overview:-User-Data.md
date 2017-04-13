@@ -1,0 +1,1 @@
+Guides the user though an analysis using user-provided data.

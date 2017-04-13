@@ -24,6 +24,7 @@ The user will be given an opportunity to provide the name of the variables that 
 - Any numeric covariates will be treated as categorical if there are less than 15 levels (inclusive). Otherwise, the covariate will be treated as continuous. This has implications for 
   - plotting: bar chart versus histogram, respectively
   - calculating sample means: for categorical covariates, the mean will be the average of the numeric codings
+    - At the moment, software can only handle binary covariates. This issue [has been documented](https://github.com/sanoke/hetviz/issues/19) and support for polyomous covariates will be added in the near future.
  
 
 ## Implementation Notes

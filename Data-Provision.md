@@ -6,6 +6,7 @@ At minimum, the data should contain
 1. an **outcome** variable (can be binary or continuous)
 2. a **treatment** variable (binary, coded as 0 for 'control' and 1 as 'treated')
 3. a variable containing each observation's **subgroup assignment** (integer-valued)
+4. Up to **48** other covariates (working on extending this; document issue #).
 
 The user will be given an opportunity to provide the name of the variables that correspond to the (binary) treatment, the outcome, and the subgroup specification.
 

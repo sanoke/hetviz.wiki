@@ -91,3 +91,5 @@ After you have cleaned your data and constructed a variable indicating which sub
 ## More complex data
 
 ### Medicare data exploring the effect of stent type on revacularization rate
+
+The script [complexData-medicareSim.R](https://github.com/sanoke/hetviz/blob/simData/simulationScripts/complexData-medicareSim.R) describes data simulated to mimic a real data set. These data are contained in [complexData-medicareSim.csv](https://github.com/sanoke/hetviz/blob/simData/data/complexData-medicareSim.csv), and can also be accessed using the "Complex simulated data" option of **hetviz**. 

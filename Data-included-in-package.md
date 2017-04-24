@@ -3,12 +3,13 @@ This package contains several example datasets that can be used to explore its f
 Once the data have been simulated, it is still incomplete - we must then estimate the individual treatment effects (ITEs) that are used to group observations. The description below also contains information on how the ITEs are estimated and subgroups determined.
 
 ## Contents
-[Simple simulated data](#simple-simulated-data)
+[Simple simulated data](#simple-simulated-data) We describe in detail how to generate the *simple simulated data* included with the software.
 - [Confounding and no effect modification](#confounding-and-no-effect-modification-a)
 - [Effect modification and no confounding](#effect-modification-and-no-confounding-b)
 - [Effect modification and confounding](#effect-modification-and-confounding-c)
 - [Effect modification and confounding by effect modifiers](#effect-modification-and-confounding-with-additional-confounding-by-effect-modifiers-d)
 - [Estimation of ITEs and subgroups](#estimation-of-ites-and-subgroups)
+- [Providing data to **hetviz**](#providing-data-to-hetviz
 
 [More complex data](#more-complex-data)
 
@@ -79,8 +80,12 @@ datagen(n = 1500, effMod = TRUE, confound = TRUE, confoundEMs = TRUE)
 
 An example of how to do is is provided in [`simpleData.R`](https://github.com/sanoke/hetviz/blob/simData/simulationScripts/simpleData.R).
 
+### Providing data to **hetviz**
 
+After you have cleaned your data and constructed a variable indicating which subgroup each observation belongs to, you can provide this analytic dataset to **hetviz** under the "User-provided data" option.
+- At minimum, a user-provided dataset requires a outcome variable (can be continuous or binary), a treatment variable (should be binary), and a variable that identifies hat subgroup each observation belongs to (preferably integer-valued). Details about the required data structure can be found in [Data Provision]().
 
 
 ## More complex data
-1. Medicare data exploring the effect of stent type on revacularization rate
+
+### Medicare data exploring the effect of stent type on revacularization rate

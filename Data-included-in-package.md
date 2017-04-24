@@ -3,16 +3,16 @@ This package contains several example datasets that can be used to explore its f
 Once the data have been simulated, it is still incomplete - we must then estimate the individual treatment effects (ITEs) that are used to group observations. The description below also contains information on how the ITEs are estimated and subgroups determined.
 
 ## Contents
-[Simple simulated data](#simple-simulated-data) We describe in detail how to generate the *simple simulated data* included with the software.
-- [Confounding and no effect modification](#confounding-and-no-effect-modification-a)
-- [Effect modification and no confounding](#effect-modification-and-no-confounding-b)
-- [Effect modification and confounding](#effect-modification-and-confounding-c)
-- [Effect modification and confounding by effect modifiers](#effect-modification-and-confounding-with-additional-confounding-by-effect-modifiers-d)
-- [Estimation of ITEs and subgroups](#estimation-of-ites-and-subgroups)
-- [Providing data to **hetviz**](#providing-data-to-hetviz)
+- [Simple simulated data](#simple-simulated-data) We describe in detail how to generate the *simple simulated data* included with the software.
+  - [Confounding and no effect modification](#confounding-and-no-effect-modification-a)
+  - [Effect modification and no confounding](#effect-modification-and-no-confounding-b)
+  - [Effect modification and confounding](#effect-modification-and-confounding-c)
+  - [Effect modification and confounding by effect modifiers](#effect-modification-and-confounding-with-additional-confounding-by-effect-modifiers-d)
+  - [Estimation of ITEs and subgroups](#estimation-of-ites-and-subgroups)
+  - [Providing data to **hetviz**](#providing-data-to-hetviz)
 
-[More complex data](#more-complex-data)
-- [Medicare data exploring the effect of stent type on revacularization rate](#medicare-data-exploring-the-effect-of-stent-type-on-revacularization-rate)
+- [More complex data](#more-complex-data)
+  - [Medicare data exploring the effect of stent type on revacularization rate](#medicare-data-exploring-the-effect-of-stent-type-on-revacularization-rate)
 
 ---
 

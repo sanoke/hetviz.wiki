@@ -1,6 +1,6 @@
-[Home](https://github.com/sanoke/hetviz/wiki)
+### [Home](https://github.com/sanoke/hetviz/wiki)
 
-#### Requirements
+### Requirements
 
 [R session requirements](https://github.com/sanoke/hetviz/wiki/R-Session-Requirements)
 

@@ -7,7 +7,8 @@
 ### Data 
 
 [Data included in package](https://github.com/sanoke/hetviz/wiki/Data-included-in-package)
-- [Simple simulated data](https://github.com/sanoke/hetviz/wiki/Data-included-in-package#simple-simulated-data) 
+- [Simple simulated data](https://github.com/sanoke/hetviz/wiki/Data-included-in-package#simple-simulated-data)
+- [Complex simulated data](https://github.com/sanoke/hetviz/wiki/Data-included-in-package#complex-simulated-data) 
 
 ### Features
 

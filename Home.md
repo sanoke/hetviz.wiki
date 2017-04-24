@@ -20,6 +20,6 @@ This software allows analysts to interact with their data in ways that will allo
 ```
 install.packages("devtools")
 ```
-2. Install **hetviz** using `install_github("sanoke/hetviz")`.
+2. Install **hetviz** using `devtools::install_github("sanoke/hetviz")`.
 3. Load **hetviz** using `devtools::load_all()`.
 3. Run **hetviz** using `hetviz::hetviz()` (no arguments). The application will launch in a new window.

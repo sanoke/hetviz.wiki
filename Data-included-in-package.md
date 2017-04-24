@@ -12,6 +12,7 @@ Once the data have been simulated, it is still incomplete - we must then estimat
 - [Providing data to **hetviz**](#providing-data-to-hetviz)
 
 [More complex data](#more-complex-data)
+- [Medicare data exploring the effect of stent type on revacularization rate](#medicare-data-exploring-the-effect-of-stent-type-on-revacularization-rate)
 
 ---
 

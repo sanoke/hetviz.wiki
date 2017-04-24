@@ -11,3 +11,17 @@ In a population, there may be subpopulations for whom their (average) treatment 
 3. estimation of the subpopulation average treatment effect
 
 This software allows analysts to interact with their data in ways that will allow TEH to reveal itself.
+
+---
+
+### Installation
+
+#### Installation
+
+1. Install and load the `devtools` package in `R`, which will facilitate the installation of this package.
+```
+install.packages("devtools")
+```
+2. Install **hetviz** using `install_github("sanoke/hetviz")`.
+3. Load **hetviz** using `devtools::load_all()`.
+3. Run **hetviz** using `hetviz::hetviz()` (no arguments). The application will launch in a new window.

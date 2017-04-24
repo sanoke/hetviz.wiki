@@ -1,5 +1,7 @@
 Welcome to the User Manual for **hetviz**, an R package designed to facilitate exploratory, hypothesis-generating analyses of *treatment effect heterogeneity* (TEH).
 
+---
+
 We mean (average) *treatment effect* in the causal sense, as a comparison of what an outcome would have potentially been under treatment & what the outcome would have potentially been under no treatment. 
 - Note that this software assumes a binary treatment.
 

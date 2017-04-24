@@ -16,8 +16,6 @@ This software allows analysts to interact with their data in ways that will allo
 
 ### Installation
 
-#### Installation
-
 1. Install and load the `devtools` package in `R`, which will facilitate the installation of this package.
 ```
 install.packages("devtools")

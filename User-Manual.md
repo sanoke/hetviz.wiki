@@ -1,5 +1,3 @@
-# Contents
-
 ## Requirements
 
 [R session requirements](https://github.com/sanoke/hetviz/wiki/R-Session-Requirements)

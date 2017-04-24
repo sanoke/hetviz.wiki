@@ -4,10 +4,11 @@ Once the data have been simulated, it is still incomplete - we must then estimat
 
 ## Contents
 - [Simple simulated data](#simple-simulated-data) We describe in detail how to generate the *simple simulated data* included with the software.
-  - [Confounding and no effect modification](#confounding-and-no-effect-modification-a)
-  - [Effect modification and no confounding](#effect-modification-and-no-confounding-b)
-  - [Effect modification and confounding](#effect-modification-and-confounding-c)
-  - [Effect modification and confounding by effect modifiers](#effect-modification-and-confounding-with-additional-confounding-by-effect-modifiers-d)
+  - Simulation scenarios
+    - [Confounding and no effect modification](#confounding-and-no-effect-modification-a)
+    - [Effect modification and no confounding](#effect-modification-and-no-confounding-b)
+    - [Effect modification and confounding](#effect-modification-and-confounding-c)
+    - [Effect modification and confounding by effect modifiers](#effect-modification-and-confounding-with-additional-confounding-by-effect-modifiers-d)
   - [Estimation of ITEs and subgroups](#estimation-of-ites-and-subgroups)
   - [Providing data to **hetviz**](#providing-data-to-hetviz)
 

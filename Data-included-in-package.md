@@ -82,6 +82,5 @@ An example of how to do is is provided in [`simpleData.R`](https://github.com/sa
 
 
 
-
 ## More complex data
 1. Medicare data exploring the effect of stent type on revacularization rate

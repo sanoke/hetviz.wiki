@@ -6,7 +6,7 @@ The forest plot visualization allows the analyst to compare the subgroup-specifi
 
 ---
 
-On the *x*-axis is an integer denoting subgroup membership - a proxy for the magnitude of the SSTE, since **hetviz** requires that subgroup membership be indicated by consecutive integers where "1" corresponds to the subgroup with the smallest SSTE [[#27](https://github.com/sanoke/hetviz/issues/27)]. The *y*-axis is the scale for the SSTE.
+On the *x*-axis is an integer denoting subgroup membership - a proxy for the magnitude of the SSTE, since **hetviz** requires that subgroup membership be indicated by consecutive integers where "1" corresponds to the subgroup with the smallest SSTE [[#27](https://github.com/sanoke/hetviz/issues/27) in future update]. The *y*-axis is the scale for the SSTE.
 
 In the plot above, there are 10 red dots, denoting the median treatment effect for each of the ten estimated subgroups. For each SSTE there is a thick error bar ranging from the 25th to the 75th quantile of estimated individual treatment effects (ITEs) for that subgroup (much like the central box of a box plot) and a thin error bar with a length < 1.5 times the interquartile range (much like the whiskers of a box plot). 
 This presentation was chosen to be more accommodating to large numbers of subgroups than the traditional box plot presentation. 

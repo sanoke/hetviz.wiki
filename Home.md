@@ -15,9 +15,9 @@ In a population, there may be subpopulations for whom their (average) treatment 
 3. estimation of the subpopulation average treatment effect
 
 This software allows analysts to interact with their data in ways that will allow TEH to reveal itself, via
-- [forest plots](https://github.com/sanoke/hetviz/wiki/Forest-Plot) to check for general patterns that would suggest heterogeneity
-- [subgroup profiles](https://github.com/sanoke/hetviz/wiki/Subgroup-Profiles) to visually compare subgroups to identify distinguishing features.
-- [viz(ualization) by subgroup](https://github.com/sanoke/hetviz/wiki/Viz-by-Subgroup) to visually evaluate the covariate distributions of a specific subgroup.
+- [forest plots](Forest-Plot) to check for general patterns that would suggest heterogeneity
+- [subgroup profiles](Subgroup-Profiles) to visually compare subgroups to identify distinguishing features.
+- [viz(ualization) by subgroup](Viz-by-Subgroup) to visually evaluate the covariate distributions of a specific subgroup.
 - [covariate profiles](Covariate-Profiles) to visually compare how covariate distributions change as a function of the subgroup-specific treatment effect.
 - [viz(ualization) by covariate](Viz-by-Covariate) to visually evaluate how the distribution of a specific covariate changes as a function of the subgroup-specific treatment effect.
 

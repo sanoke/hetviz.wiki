@@ -2,7 +2,7 @@ The forest plot visualization allows the analyst to compare the subgroup-specifi
 
 ---
 
-![forest plot, many groups](https://github.com/sanoke/hetviz/blob/simData/images/forestPlot-subgroup-sim.png)
+![forest plot, many groups](https://github.com/sanoke/hetviz/blob/simData/images/forestPlot-subgroup-sim-annot.png)
 
 ---
 
@@ -16,7 +16,7 @@ If the dataset is small (i,e., <= 5,000 observations and <= 30 subgroups) then t
 
 ---
 
-![forest plot, many groups](https://github.com/sanoke/hetviz/blob/simData/images/forestPlot-indiv-sim.png)
+![forest plot, many groups](https://github.com/sanoke/hetviz/blob/simData/images/forestPlot-indiv-sim-annot.png)
 
 ---
 

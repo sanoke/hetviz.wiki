@@ -20,4 +20,4 @@
 
 ### Example
 
-[Analysis of user-provided data](Brief-Overview:-User-Data)
+[Analysis of user-provided data](User-Data)

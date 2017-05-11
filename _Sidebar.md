@@ -16,8 +16,3 @@
 [Required structure of data](Data-Provision)
 
 [Data included in package](Data-included-in-package)
-
-
-### Example
-
-[Analysis of user-provided data](User-Data)

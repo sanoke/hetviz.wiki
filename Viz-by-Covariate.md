@@ -1,1 +1,0 @@
-Information about this tab and how to use it.
